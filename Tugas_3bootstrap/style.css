@@ -126,9 +126,9 @@ body {
     border-radius: 50%;
     overflow: hidden;
 
-    border: 8px solid #ffc107;
+    border: 8px solid #ffffff;
 
-    box-shadow: 0 0 50px rgba(255,193,7,0.2);
+    box-shadow: 0 0 50px rgba(255,255,255,0.2);
 }
 
 .profile-circle img {
@@ -142,7 +142,6 @@ body {
 
     border-radius: 50%;
 }
-
 
 
 /* GENERAL SECTION */
