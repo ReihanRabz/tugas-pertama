@@ -348,10 +348,6 @@ footer {
         height: 250px;
     }
 
-    .profile-circle h2 {
-        font-size: 75px;
-    }
-
 }
 
 @media (max-width: 576px) {
@@ -371,10 +367,6 @@ footer {
     .profile-circle {
         width: 210px;
         height: 210px;
-    }
-
-    .profile-circle h2 {
-        font-size: 65px;
     }
 
     .section-padding {
