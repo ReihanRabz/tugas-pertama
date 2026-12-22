@@ -1,0 +1,814 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>belibook.com | Toko Buku Online</title>
+
+    <meta name="description" content="Temukan buku terbaik, mulai dari novel, bisnis, pengembangan diri, hingga e-book di belibook.com.">
+
+    <!-- GOOGLE FONT -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- BOOTSTRAP CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- BOOTSTRAP ICONS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <!-- CUSTOM CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= ANNOUNCEMENT BAR ================= -->
+    <div class="announcement-bar">
+        <div class="container d-flex justify-content-between align-items-center">
+
+            <div>
+                <i class="bi bi-truck me-2"></i>
+                Gratis Ongkir untuk pembelian di atas Rp200.000
+            </div>
+
+            <div class="announcement-links">
+                <a href="#footer">Bantuan</a>
+                <span>|</span>
+                <a href="#about">Tentang Kami</a>
+                <span>|</span>
+                <a href="#footer">Kontak</a>
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- ================= MAIN HEADER ================= -->
+    <header class="main-header">
+
+        <div class="container">
+
+            <div class="header-content">
+
+                <!-- LOGO -->
+                <a href="#" class="brand-logo">
+                    <i class="bi bi-book-half"></i>
+                    <span>beli<span class="brand-highlight">book</span></span>
+                </a>
+
+
+                <!-- SEARCH BAR -->
+                <form class="search-form" id="searchForm">
+
+                    <input
+                        type="search"
+                        id="searchInput"
+                        placeholder="Cari judul buku, penulis, atau kategori..."
+                        aria-label="Cari buku"
+                    >
+
+                    <button type="submit" aria-label="Cari">
+                        <i class="bi bi-search"></i>
+                    </button>
+
+                </form>
+
+
+                <!-- HEADER ACTIONS -->
+                <div class="header-actions">
+
+                    <button class="header-action" id="loginButton">
+                        <i class="bi bi-person"></i>
+                        <span>
+                            Masuk
+                            <small>Daftar</small>
+                        </span>
+                    </button>
+
+                    <button class="header-action cart-trigger" id="cartButton">
+                        <i class="bi bi-cart3"></i>
+                        <span>
+                            Keranjang
+                            <small id="cartCount">0 Produk</small>
+                        </span>
+                        <span class="cart-badge" id="cartBadge">0</span>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= NAVIGATION ================= -->
+    <nav class="main-navigation navbar navbar-expand-lg sticky-top">
+
+        <div class="container">
+
+            <button
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarMenu"
+                aria-controls="navbarMenu"
+                aria-expanded="false"
+                aria-label="Toggle navigation"
+            >
+                <i class="bi bi-list"></i>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarMenu">
+
+                <ul class="navbar-nav navigation-list">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">
+                            <i class="bi bi-house-door me-1"></i>
+                            Beranda
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#categories">
+                            Kategori
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#bestsellers">
+                            Buku Terlaris
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#promotions">
+                            Promo
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#ebooks">
+                            E-Book
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#featured">
+                            Buku Unggulan
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#footer">
+                            Kontak
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero-section">
+
+        <div class="container">
+
+            <div class="row g-3">
+
+                <!-- MAIN HERO -->
+                <div class="col-lg-8">
+
+                    <div class="hero-banner">
+
+                        <div class="hero-overlay"></div>
+
+                        <div class="hero-content">
+
+                            <span class="hero-label">
+                                SELAMAT DATANG DI BELIBOOK
+                            </span>
+
+                            <h1>
+                                Buku untuk Hidup yang
+                                <span>Lebih Baik</span>
+                            </h1>
+
+                            <p>
+                                Temukan ribuan buku terbaik, fisik maupun digital,
+                                hanya di belibook.com.
+                            </p>
+
+                            <a href="#featured" class="btn btn-yellow">
+                                Mulai Belanja
+                                <i class="bi bi-arrow-right ms-2"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PROMOTION BANNER -->
+                <div class="col-lg-4">
+
+                    <div class="promotion-banner" id="promotions">
+
+                        <span class="promotion-label">
+                            SPECIAL OFFER
+                        </span>
+
+                        <h2>
+                            Diskon hingga
+                            <span>50%</span>
+                        </h2>
+
+                        <p>
+                            Untuk buku pilihan minggu ini.
+                        </p>
+
+                        <a href="#bestsellers" class="btn btn-navy">
+                            Belanja Sekarang
+                            <i class="bi bi-arrow-right ms-2"></i>
+                        </a>
+
+                        <div class="promotion-decoration">
+                            <i class="bi bi-book-half"></i>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= CATEGORIES ================= -->
+    <section class="categories-section section-spacing" id="categories">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-subtitle">JELAJAHI KOLEKSI</span>
+                    <h2>Kategori Buku</h2>
+                </div>
+            </div>
+
+
+            <div class="category-grid" id="categoryContainer">
+
+                <!-- Categories generated by app.js -->
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FEATURED BOOKS ================= -->
+    <section class="books-section section-spacing" id="featured">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-subtitle">PILIHAN EDITOR</span>
+                    <h2>Buku Unggulan</h2>
+                </div>
+
+                <a href="#catalog" class="view-all">
+                    Lihat Semua
+                    <i class="bi bi-arrow-right"></i>
+                </a>
+
+            </div>
+
+
+            <div class="row g-3" id="featuredBooks">
+
+                <!-- Featured books generated by app.js -->
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= BEST SELLERS ================= -->
+    <section class="books-section section-spacing bg-soft" id="bestsellers">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-subtitle">PALING DICARI</span>
+                    <h2>Buku Terlaris</h2>
+                </div>
+
+                <a href="#catalog" class="view-all">
+                    Lihat Semua
+                    <i class="bi bi-arrow-right"></i>
+                </a>
+
+            </div>
+
+
+            <div class="row g-3" id="bestSellerBooks">
+
+                <!-- Best sellers generated by app.js -->
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= PROMOTIONAL BANNER ================= -->
+    <section class="mid-promotion section-spacing" id="ebooks">
+
+        <div class="container">
+
+            <div class="ebook-banner">
+
+                <div class="ebook-content">
+
+                    <span>DISCOVER DIGITAL READING</span>
+
+                    <h2>
+                        Ribuan Buku,
+                        <br>
+                        Satu Genggaman.
+                    </h2>
+
+                    <p>
+                        Nikmati pengalaman membaca yang praktis
+                        dengan koleksi e-book pilihan.
+                    </p>
+
+                    <a href="#catalog" class="btn btn-yellow">
+                        Jelajahi E-Book
+                        <i class="bi bi-arrow-right ms-2"></i>
+                    </a>
+
+                </div>
+
+                <div class="ebook-decoration">
+                    <i class="bi bi-tablet"></i>
+                    <i class="bi bi-book"></i>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= NEW ARRIVALS ================= -->
+    <section class="books-section section-spacing">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-subtitle">KOLEKSI TERBARU</span>
+                    <h2>Buku Terbaru</h2>
+                </div>
+
+                <a href="#catalog" class="view-all">
+                    Lihat Semua
+                    <i class="bi bi-arrow-right"></i>
+                </a>
+
+            </div>
+
+
+            <div class="row g-3" id="newArrivals">
+
+                <!-- New arrivals generated by app.js -->
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= RECOMMENDED BOOKS ================= -->
+    <section class="books-section section-spacing bg-soft" id="catalog">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-subtitle">TEMUKAN BACAANMU</span>
+                    <h2>Rekomendasi Buku</h2>
+                </div>
+
+            </div>
+
+
+            <!-- FILTER -->
+            <div class="catalog-filters">
+
+                <div class="filter-group">
+
+                    <select id="categoryFilter" class="form-select">
+                        <option value="all">Semua Kategori</option>
+                    </select>
+
+                    <select id="originFilter" class="form-select">
+                        <option value="all">Semua Koleksi</option>
+                        <option value="International">Buku Internasional</option>
+                        <option value="Indonesia">Buku Indonesia</option>
+                    </select>
+
+                    <select id="sortFilter" class="form-select">
+                        <option value="default">Urutan Default</option>
+                        <option value="price-low">Harga Terendah</option>
+                        <option value="price-high">Harga Tertinggi</option>
+                        <option value="rating">Rating Tertinggi</option>
+                    </select>
+
+                </div>
+
+                <button class="btn btn-outline-secondary" id="resetFilter">
+                    <i class="bi bi-arrow-counterclockwise me-1"></i>
+                    Reset
+                </button>
+
+            </div>
+
+
+            <div class="catalog-info">
+                <p id="catalogResult">
+                    Menampilkan koleksi buku
+                </p>
+            </div>
+
+
+            <!-- PRODUCT GRID -->
+            <div class="row g-3" id="allBooks">
+
+                <!-- All books generated by app.js -->
+
+            </div>
+
+
+            <div class="empty-state d-none" id="emptyState">
+
+                <i class="bi bi-book"></i>
+
+                <h3>Buku tidak ditemukan</h3>
+
+                <p>
+                    Coba gunakan kata kunci atau kategori lainnya.
+                </p>
+
+            </div>
+
+
+            <div class="text-center mt-4">
+
+                <button class="btn btn-outline-navy" id="loadMoreButton">
+                    Lihat Lebih Banyak
+                    <i class="bi bi-chevron-down ms-2"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= SERVICE BENEFITS ================= -->
+    <section class="benefits-section section-spacing">
+
+        <div class="container">
+
+            <div class="row g-4">
+
+                <div class="col-6 col-lg-3">
+
+                    <div class="benefit-item">
+
+                        <i class="bi bi-shield-check"></i>
+
+                        <div>
+                            <h5>Transaksi Aman</h5>
+                            <p>Belanja dengan nyaman</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-6 col-lg-3">
+
+                    <div class="benefit-item">
+
+                        <i class="bi bi-arrow-repeat"></i>
+
+                        <div>
+                            <h5>Pengembalian Mudah</h5>
+                            <p>Proses yang praktis</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-6 col-lg-3">
+
+                    <div class="benefit-item">
+
+                        <i class="bi bi-headset"></i>
+
+                        <div>
+                            <h5>Layanan Pelanggan</h5>
+                            <p>Siap membantu kamu</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-6 col-lg-3">
+
+                    <div class="benefit-item">
+
+                        <i class="bi bi-tablet"></i>
+
+                        <div>
+                            <h5>Buku Digital</h5>
+                            <p>Baca kapan saja</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= NEWSLETTER ================= -->
+    <section class="newsletter-section section-spacing">
+
+        <div class="container">
+
+            <div class="newsletter-box">
+
+                <div class="newsletter-content">
+
+                    <i class="bi bi-envelope-paper"></i>
+
+                    <div>
+                        <h3>Jangan Lewatkan Buku Terbaru!</h3>
+                        <p>
+                            Dapatkan informasi promo dan rekomendasi buku.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <form id="newsletterForm" class="newsletter-form">
+
+                    <input
+                        type="email"
+                        id="newsletterEmail"
+                        placeholder="Masukkan email Anda"
+                        required
+                    >
+
+                    <button type="submit">
+                        Daftar
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="main-footer" id="footer">
+
+        <div class="container">
+
+            <div class="row g-4">
+
+                <div class="col-lg-4">
+
+                    <a href="#" class="brand-logo footer-logo">
+                        <i class="bi bi-book-half"></i>
+                        <span>beli<span class="brand-highlight">book</span></span>
+                    </a>
+
+                    <p class="footer-description">
+                        Temukan inspirasi dan pengetahuan melalui
+                        koleksi buku terbaik dari belibook.com.
+                    </p>
+
+                    <div class="social-links">
+
+                        <a href="#" aria-label="Instagram">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+
+                        <a href="#" aria-label="Facebook">
+                            <i class="bi bi-facebook"></i>
+                        </a>
+
+                        <a href="#" aria-label="YouTube">
+                            <i class="bi bi-youtube"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-6 col-lg-2">
+
+                    <h5>Belibook</h5>
+
+                    <ul>
+                        <li><a href="#about">Tentang Kami</a></li>
+                        <li><a href="#featured">Koleksi Buku</a></li>
+                        <li><a href="#bestsellers">Buku Terlaris</a></li>
+                        <li><a href="#promotions">Promo</a></li>
+                    </ul>
+
+                </div>
+
+
+                <div class="col-6 col-lg-3">
+
+                    <h5>Bantuan</h5>
+
+                    <ul>
+                        <li><a href="#footer">Pusat Bantuan</a></li>
+                        <li><a href="#footer">Cara Pembelian</a></li>
+                        <li><a href="#footer">Pengiriman</a></li>
+                        <li><a href="#footer">Pengembalian</a></li>
+                    </ul>
+
+                </div>
+
+
+                <div class="col-lg-3">
+
+                    <h5>Hubungi Kami</h5>
+
+                    <ul class="contact-list">
+
+                        <li>
+                            <i class="bi bi-envelope"></i>
+                            hello@belibook.com
+                        </li>
+
+                        <li>
+                            <i class="bi bi-telephone"></i>
+                            +62 812 0000 0000
+                        </li>
+
+                        <li>
+                            <i class="bi bi-geo-alt"></i>
+                            Indonesia
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-bottom">
+
+                <p>
+                    &copy; 2026 belibook.com. All Rights Reserved.
+                </p>
+
+                <p>
+                    Made with <i class="bi bi-heart-fill"></i> for Book Lovers.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ================= SHOPPING CART MODAL ================= -->
+    <div class="modal fade" id="cartModal" tabindex="-1" aria-labelledby="cartModalLabel" aria-hidden="true">
+
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+
+                    <h5 class="modal-title" id="cartModalLabel">
+                        <i class="bi bi-cart3 me-2"></i>
+                        Keranjang Belanja
+                    </h5>
+
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+
+                </div>
+
+
+                <div class="modal-body" id="cartItems">
+
+                    <!-- Cart items generated by app.js -->
+
+                </div>
+
+
+                <div class="modal-footer cart-footer">
+
+                    <div class="cart-total">
+                        <span>Total Belanja</span>
+                        <h4 id="cartTotal">Rp0</h4>
+                    </div>
+
+                    <button class="btn btn-yellow" id="checkoutButton">
+                        Lanjut Checkout
+                        <i class="bi bi-arrow-right ms-2"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ================= PRODUCT DETAIL MODAL ================= -->
+    <div class="modal fade" id="productModal" tabindex="-1" aria-labelledby="productModalLabel" aria-hidden="true">
+
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+
+            <div class="modal-content" id="productDetail">
+
+                <!-- Product detail generated by app.js -->
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ================= BOOTSTRAP JAVASCRIPT ================= -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- PRODUCT DATA -->
+    <script src="products.js"></script>
+
+    <!-- APPLICATION LOGIC -->
+    <script src="app.js"></script>
+
+</body>
+</html>
