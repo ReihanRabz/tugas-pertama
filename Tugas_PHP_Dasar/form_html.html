@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Input Produk</title>
+</head>
+
+<body>
+
+    <h1>Form Input Produk</h1>
+
+    <p>Silakan masukkan informasi produk baru.</p>
+
+    <form action="process.php" method="POST">
+
+        <!-- Input Nama Produk -->
+        <label for="nama_produk">Nama Produk:</label>
+        <br>
+        <input
+            type="text"
+            id="nama_produk"
+            name="nama_produk"
+            placeholder="Masukkan nama produk"
+        >
+
+        <br><br>
+
+        <!-- Input Harga -->
+        <label for="harga">Harga Produk:</label>
+        <br>
+        <input
+            type="number"
+            id="harga"
+            name="harga"
+            placeholder="Masukkan harga produk"
+        >
+
+        <br><br>
+
+        <!-- Input Deskripsi -->
+        <label for="deskripsi">Deskripsi Produk:</label>
+        <br>
+        <textarea
+            id="deskripsi"
+            name="deskripsi"
+            rows="5"
+            cols="30"
+            placeholder="Masukkan deskripsi produk"
+        ></textarea>
+
+        <br><br>
+
+        <!-- Tombol Submit -->
+        <button type="submit">Simpan Produk</button>
+
+    </form>
+
+</body>
+
+</html>
